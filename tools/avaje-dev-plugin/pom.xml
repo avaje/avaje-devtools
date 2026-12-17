@@ -27,7 +27,7 @@
 
   <properties>
     <maven.compiler.release>21</maven.compiler.release>
-    <maven.version>3.10.2</maven.version>
+    <maven.version>3.10.3</maven.version>
     <surefire.useModulePath>false</surefire.useModulePath>
   </properties>
 
@@ -54,13 +54,13 @@
     <dependency>
       <groupId>io.avaje</groupId>
       <artifactId>avaje-jex</artifactId>
-      <version>3.7-RC4</version>
+      <version>3.7</version>
     </dependency>
 
     <dependency>
       <groupId>io.avaje</groupId>
       <artifactId>junit</artifactId>
-      <version>1.8</version>
+      <version>17.0</version>
       <scope>test</scope>
     </dependency>
   </dependencies>
